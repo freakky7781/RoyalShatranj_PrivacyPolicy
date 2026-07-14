@@ -1,0 +1,45 @@
+Privacy Policy
+
+Effective Date: 14-07-26
+
+This Privacy Policy explains how Royal Shatranj (“we,” “our,” or “the App”) collects, uses, stores, and shares information when you use our chess game application.
+
+Information We Collect
+We may collect the following information:
+
+Account information such as username, display name, email address, and authentication details when you sign up or use Google sign-in.
+Gameplay and profile data such as game statistics, settings, saved games, puzzle progress, daily puzzle progress, lesson progress, and game history.
+Device and app usage information that may be collected automatically by third-party services used by the App, such as Firebase, Google, and AdMob.
+Local data stored on your device, such as session details, preferences, and app settings, using local storage mechanisms.
+How We Use Your Information
+We use your information to:
+
+Create and manage your account
+Save and sync your game progress and preferences
+Provide sign-in and account recovery features
+Improve gameplay features and app performance
+Show advertisements where advertising services are enabled
+Third-Party Services
+The App uses third-party services including:
+
+Firebase / Google for authentication, cloud storage, and database services
+AdMob for advertising services
+These services may collect and process information according to their own privacy policies.
+
+Data Sharing
+We do not sell your personal information. We may share information with service providers that help us operate the App, such as Firebase, Google, and AdMob, for authentication, storage, analytics, and advertising purposes. We may also disclose information if required by law.
+
+Data Retention and Deletion
+Cloud data may be retained while your account remains active. If you delete your account, we will attempt to remove associated data from our systems. Local data may also be removed by clearing app storage or browser data.
+
+Your Choices
+You may use the App in guest mode without creating an account. You may sign out, delete your account, or clear local app data at any time. Please note that some information may remain in backup or third-party service logs for a limited time.
+
+Children’s Privacy
+The App is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us so we can remove it.
+
+Security
+We take reasonable steps to protect information stored through our service providers and on your device, but no system is completely secure.
+
+Contact Us
+If you have any questions about this Privacy Policy, please contact us at vrushrikk18@gmail.com.
